@@ -1,0 +1,57 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "level_01.tmx",
+    "expandedProjectPaths": [
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "/Users/de-souza-castror/Projects/personal/example/assets/tiles/example_game.tsx": {
+            "scaleInDock": 1
+        },
+        "level_01.tmx": {
+            "scale": 1,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 251,
+                "y": 75.5
+            }
+        },
+        "level_01.tmx#tilemap": {
+            "scaleInDock": 1.5749
+        },
+        "level_02.tmx": {
+            "scale": 1.5160416666666667,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 239.76913563281573,
+                "y": 159.95602583482204
+            }
+        },
+        "level_02.tmx#tilemap": {
+            "scaleInDock": 1
+        }
+    },
+    "last.imagePath": "/Users/de-souza-castror/Projects/personal/workshop_flame/assets/images",
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "openFiles": [
+        "level_01.tmx"
+    ],
+    "project": "workshop_flame_tiled.tiled-project",
+    "recentFiles": [
+        "level_01.tmx",
+        "level_02.tmx"
+    ],
+    "tileset.embedInMap": true,
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
